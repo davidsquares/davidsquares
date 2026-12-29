@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="banner.svg" width="100%" alt="Terminal que compila el perfil: Hola, soy David" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2f81f7&height=180&section=header" width="100%" alt="" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3500&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&height=70&lines=Hola%2C+soy+David;Estudiante+de+Sistemas+Computacionales;" alt="Hola, soy David" />
 
 </div>
 
